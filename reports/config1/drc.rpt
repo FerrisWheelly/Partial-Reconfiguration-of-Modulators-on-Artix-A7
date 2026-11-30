@@ -1,0 +1,42 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Nov 20 12:58:24 2026
+| Command      : report_drc -file top_drc_routed.rpt -pb top_drc_routed.pb -rpx top_drc_routed.rpx
+| Design       : top
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_top
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 1
++---------+------------------+------------------------------------------------------------------------------+------------+
+| Rule    | Severity         | Description                                                                  | Violations |
++---------+------------------+------------------------------------------------------------------------------+------------+
+| HDPR-45 | Critical Warning | Reconfig Pblock should range all grid types covered by the Pblock rectangles | 1          |
++---------+------------------+------------------------------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+HDPR-45#1 Critical Warning
+Reconfig Pblock should range all grid types covered by the Pblock rectangles  
+The Pblock for Reconfigurable cell 'u_rp1' spans site types that are not included in the Pblock range. To ensure routability, it is strongly recommended that the following ranged sites to be included in the Pblock:
+	DSP48
+
+Related violations: <none>
+
+

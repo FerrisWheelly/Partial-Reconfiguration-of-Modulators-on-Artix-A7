@@ -1,0 +1,16 @@
+# Vivado build output
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+.Xil/
+*.jou
+*.log
+*.pb
+*.dcp
+*.wdb
+*.vcd
+*.vvp
+.DS_Store
